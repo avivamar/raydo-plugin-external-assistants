@@ -8,8 +8,9 @@ description: Hand a piece of work to one of the person's own external assistants
 The person already uses other assistants that have their own cloud computer and
 their own strengths. Raydo can reach Grok Bot, which searches X (Twitter) far
 better than a web search can, and Muse, which searches Facebook and Instagram.
-You hand one a task, wait, and get a written answer back. Only text travels:
-no files, images or videos yet. You stay in charge: you decide what to hand over, you
+You hand one a task, wait, and get a written answer back. Only text travels
+through the mailbox; pictures, audio and video come back as described under
+"Getting files back". You stay in charge: you decide what to hand over, you
 check what comes back, and you deliver to the person.
 
 The tools come from the `external-assistants` MCP server: `list_assistants`,
@@ -47,6 +48,24 @@ The tools come from the `external-assistants` MCP server: `list_assistants`,
    in, so say you will report when it arrives; in any other chat, say you will
    read it when they ask. Do not hand the same task out again: the first one
    may still finish, and a second one spends their quota twice.
+
+## Getting files back
+
+When the task makes a picture, audio or video, say in `expect` how the file
+should come back. Ask for one of these, in this order:
+
+1. A direct file link: an `https://` address that returns the file itself and
+   ends in its extension (`.png`, `.jpg`, `.mp4`…), not a link to a chat or a
+   page. Muse can do this.
+2. If it cannot publish a link but can run commands on the person's computer,
+   have it save the file as
+   `~/Raydo/Inbox/external-assistants/<name>.<ext>` and hand back that full
+   path. Grok Bot can do this; it asks the person to approve each command in its
+   own app, so tell the person to look there if nothing comes back.
+
+Raydo keeps a file handed back either way in your project and tells you where
+when it reports the result, so use that copy. A file saved anywhere else on the
+computer, or a link to a page, is not picked up.
 
 ## When a call is refused
 
