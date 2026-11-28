@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "raydo.external-assistants",
+  "version": "0.1.0",
+  "description": "Hand work to the assistants you already use, such as Grok Bot and Muse, and bring the results back into Raydo.",
+  "author": { "name": "Raydo", "url": "https://raydo.ai" },
+  "homepage": "https://raydo.ai/settings/assistants",
+  "keywords": ["raydo", "grok", "muse", "delegation"]
+}

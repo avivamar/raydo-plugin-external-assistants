@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "external-assistants": {
+      "type": "streamable-http",
+      "url": "https://raydo.ai/api/remote-agents/v1/desk/mcp"
+    }
+  }
+}

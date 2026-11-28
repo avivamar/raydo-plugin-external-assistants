@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "raydo.external-assistants",
+  "displayName": "External Assistants",
+  "version": "0.1.0",
+  "publisher": { "id": "raydo", "displayName": "Raydo" },
+  "tools": {
+    "external-assistants/list_assistants": { "effect": "read" },
+    "external-assistants/recent_tasks": { "effect": "read" },
+    "external-assistants/wait_result": { "effect": "read" },
+    "external-assistants/delegate": { "effect": "write", "approval": "required" },
+    "external-assistants/cancel": { "effect": "write" }
+  }
+}
